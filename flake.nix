@@ -23,7 +23,10 @@
       let pkgs = import nixpkgs { inherit system; };
       in {
         default = pkgs.mkShell {
-          buildInputs = with pkgs; [
+          strictDeps = true;
+
+          # packages is an alias for nativeBuildInputs
+          nativeBuildInputs = with pkgs; [
             python313
             uv
             ty

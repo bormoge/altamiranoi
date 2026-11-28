@@ -32,6 +32,8 @@ buildPythonPackage rec {
 
   postPatch = "";
 
+  strictDeps = true;
+
   build-system = [
     hatchling
   ];

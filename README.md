@@ -1,4 +1,4 @@
-[![License](https://img.shields.io/github/license/bormoge/altamiranoi)](https://github.com/bormoge/altamiranoi/blob/main/LICENSE)
+[![License](https://img.shields.io/badge/License-GPL--3.0--or--later-blue.svg)](https://github.com/bormoge/altamiranoi/blob/main/LICENSE)
 [![Pypi](https://img.shields.io/pypi/v/altamiranoi)](https://pypi.org/project/altamiranoi/)
 
 # altamiranoi
